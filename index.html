@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo Experiment</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blob"></div>
+    <div class="background-blob blob-2"></div>
+    
+    <div class="app-container glass-panel">
+        <header>
+            <h1>Tasks</h1>
+            <p class="subtitle">Stay productive, stay focused.</p>
+        </header>
+        
+        <div class="input-container">
+            <input type="text" id="todo-input" placeholder="What needs to be done?">
+            <button id="add-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+        
+        <ul id="todo-list" class="todo-list">
+            <!-- Items will be generated here -->
+        </ul>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
